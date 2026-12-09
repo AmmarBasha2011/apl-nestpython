@@ -1,20 +1,20 @@
 {
-  "name": "nestpython",
-  "package": "nestpython",
-  "version": "1.0.0",
-  "title": "مكتبة nestpython — مكتبة nestpython للغة APL للغة APL",
-  "description": "مكتبة nestpython للغة APL. كلمات عربية للغة APL تلف حزمة nestpython.",
-  "entry": "nestpython_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "nestpython"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "nestpython"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-nestpython"
+ "name": "nestpython",
+ "package": "nestpython",
+ "version": "1.0.0",
+ "title": "مكتبة nestpython للغة APL",
+ "description": "مكتبة nestpython للغة APL. كلمات عربية للغة APL تلف حزمة nestpython.",
+ "entry": "nestpython_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "nestpython"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "nestpython"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-nestpython"
 }
